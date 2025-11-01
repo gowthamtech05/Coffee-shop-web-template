@@ -1,0 +1,334 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.bg-home{
+     background-image: url(./asset/wallpaperflare.com_wallpaper\ \(1\).jpg);
+     background-repeat: no-repeat;
+     background-size: cover;
+     width: 100%;
+     height: 100%; 
+}
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#header{
+    background: rgba(0, 0, 0, 0.5);
+    padding: 15px 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 2px black;
+    color: white;
+    margin: 0px 50px;
+}
+#header main div{
+    width: 80px;
+    height: 80px;
+    filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%) hue-rotate(322deg) brightness(108%) contrast(101%);
+}
+#header div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+#header h1{
+    font-size: 45px;
+}
+#header main{
+    display: flex;
+    justify-content: space-between;
+}
+#header main nav{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+
+}
+#header main nav ul{
+    display: flex;
+    gap: 40px;
+    cursor: pointer;
+}
+#header main nav ul li:hover{
+    color: #AB7C48;    
+}
+#header main nav button{
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+    width: 150px;
+    background: transparent;
+    color: white;
+    border: solid white 1px;
+    cursor: pointer;
+}
+#header main nav button:hover{
+    color: #AB7C48; 
+    border: solid #AB7C48 1px;
+}
+#home{
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+#home p{
+    color: #AB7C48;
+    font-size: 30px;
+}
+#home h1{
+    font-size: 100px;
+    color: white;
+}
+#home h5{
+    font-size: 30px;
+    font-weight: 100;
+    color: white;
+}
+#home button{
+    padding: 10px 30px;
+    cursor: pointer;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 800; 
+    margin-top: 40px;
+    font-size: 20px;
+    border-radius: 30px;
+    border: none;
+}
+#home button:nth-child(1){
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+#home button:nth-child(1):hover{
+    color: #AB7C48; 
+    background: white;
+}
+#home button:nth-child(2){
+    background: #AB7C48;
+    color: white;
+    cursor: pointer;
+}
+#home button:nth-child(2):hover{
+    background: white;
+    color: #AB7C48;
+}
+#about{
+    background: #997449;
+    padding: 100px 50px;
+}
+#about figure{
+    display: flex;
+}
+#about figure .img-container{
+    width: 40%;
+}
+#about figure img{
+    border-radius: 30px;
+}
+#about figure article{
+    width: 45%;
+    display: flex;
+    color: white;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 8%;
+}
+#about figure article p{
+    margin-top: 10px;
+    font-size: 25px;
+}
+#about figure article h1{
+    font-size: 55px;
+}
+#about figure article button{
+    width: 30%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+    font-weight: 900;
+    margin-top: 30px;
+    padding: 15px;
+    border-radius: 30px;
+    border: solid white 1px;
+    color: white;
+    background: transparent;
+    cursor: pointer;
+}
+#about figure article button:hover{
+    background: #AB7C48;
+    color: #9c5605;
+}
+#menu{
+    background: #be9d77;
+    padding: 100px; 
+}
+#menu div{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+#menu header{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 50px;
+    font-size: 20px;
+    color: white;
+}
+#menu img{
+    border-radius: 20px;
+}
+#review{
+    background-image: url(./asset/pexels-apgpotr-702251.jpg);
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 8%;
+}
+#review header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+#review div header h1{
+    font-size: 50px;
+}
+#review div{
+    background: rgba(0, 0, 0, 0.5);
+    padding: 60px;
+    border-radius: 20px;
+}
+#review div main menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 150px;
+}
+#review div main menu h1{
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+#review div main menu h2{
+    color: #be9d77;
+}
+#contact{
+    background-image: url(./asset/pexels-thirdman-8937407.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 100px;
+    gap: 10px;
+}
+#contact header{
+    font-size: 30px;
+}
+#contact article{
+    display: flex;
+    font-size: 25px;
+    gap: 50px;
+}
+#contact input{
+    padding: 15px;
+    font-size: 20px;
+    border: solid white 1px;
+    border-radius: 30px;
+    background: rgba(0, 0, 0, 0.1);
+}
+#contact input::placeholder{
+    color: white;
+    font-size: 15px;
+}
+#contact p{
+    margin-top: 20px;
+}
+#contact address{
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    width: 48%;
+}
+#contact button{
+    width: 30%;
+    padding: 20px;
+    border-radius: 30px;
+    border: none;
+    margin-top: 50px;
+    margin-left: 35%;
+    font-weight: 800;
+    background: #be9d77;
+    color: white;
+    cursor: pointer;
+}
+#contact button:hover{
+    background: #AB7C48;
+}
+#footer-page{
+    width: 100%;
+    height: 40vh;
+    font-size: 15px;
+    background: #be9d77;
+    padding: 20px;
+    gap: 20px;
+    color: white;
+}
+#footer-page footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#footer-page footer div{
+    width: 30%;
+}
+#footer-page footer div p{
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+#footer-page footer h4{
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+#footer-page figure{
+    display: flex;
+    align-items: start;
+}
+#footer-page figure img{
+    width: 5%;
+}
+#footer-page footer div  address{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 40px;
+    margin-top: 10px;
+}
+#footer-page footer div h6{
+    font-size: 20px;
+    margin-top: 10px;
+    font-weight: 400;
+}
+#footer-page article{
+    margin: 20px 80px;
+    font-weight: 100;
+}
